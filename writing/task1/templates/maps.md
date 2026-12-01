@@ -110,6 +110,16 @@ In 2000, a fountain occupied the northern section of the park, and a car park st
 
 By 2020, the fountain had been replaced by a flower garden, while a new café had taken the place of the eastern car park. The playground on the western side had been enlarged, with several benches added nearby. Despite these changes, the entrance on the southern side and the path running through the centre of the park were retained.
 
+
+**模板2**
+The maps illustrate the changes that have taken place in [Porth Harbour] between [2000] and the present day.
+
+Overall, it is clear that [the harbour] has undergone considerable development, [particularly in terms of tourist and commercial facilities]. Despite these changes, [the main road and both car parks] have remained in their original locations.
+
+Looking first at [the western part of the harbour], [additional showers and toilets] have been constructed [to the north of the southern car park], which is now directly accessible from the main road. In addition, [the areas originally used by fishing boats and private yachts] have exchanged positions. Further north, an additional dock has been constructed, while the northern public beach remains unchanged.
+
+Turning to [the southeastern part of the harbour], the most notable change has been [the conversion of the disused castle into a hotel]. The existing road has been extended to provide access to [the hotel], and the adjacent beach is now reserved for hotel guests. Furthermore, [cafés and shops] have been established to the west of the lifeboat station, which remains in its original location.
+
 ## 7. 常见错误（来自此前地图题训练）
 
 | 错误 | 正确写法 | 检查重点 |
